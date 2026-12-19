@@ -1,0 +1,38 @@
+{
+  "alpha": 1,
+  "delta": 0.4,
+  "gamma": 0.04,
+  "epsilon": 0.02,
+  "mu": 1,
+  "L": 17,
+  "seed": 20261201,
+  "solver": "ode15s",
+  "tspan": [
+    0,
+    20
+  ],
+  "sample_step": 0.01,
+  "common_ropt": 0.0001,
+  "strict_ropt": 1e-06,
+  "feasibility_target": 1e-06,
+  "relative_reference_target": 1e-05,
+  "reference_acceptance_ropt": 1e-08,
+  "reference_acceptance_feasibility": 1e-10,
+  "noise_sigma": 0.09803921568627451,
+  "reference_target": 1e-10,
+  "ssim_radius": 1.5,
+  "ssim_exponents": [
+    1,
+    1,
+    1
+  ],
+  "ssim_constants": [
+    0.0001,
+    0.0009,
+    0.00045
+  ],
+  "activity_tolerance": 1e-06,
+  "peak_intensity": 1,
+  "rng_algorithm": "twister",
+  "reference_step": 0.058823529411764705
+}

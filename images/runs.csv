@@ -1,0 +1,8 @@
+series,image,theta_mode,RelTol,AbsTol,rhs_calls,samples
+cameraman_exp,cameraman,exponential,1e-07,1e-09,54141,2001
+coins_exp,coins,exponential,1e-07,1e-09,13156,2001
+fabric_exp,fabric,exponential,1e-07,1e-09,12883,2001
+synthetic_fixed,synthetic,constant,1e-07,1e-09,844,2001
+synthetic_exp,synthetic,exponential,1e-07,1e-09,5173,2001
+cameraman_fixed,cameraman,constant,1e-07,1e-09,10799,2001
+cameraman_tight,cameraman,exponential,1e-08,1e-10,59462,2001

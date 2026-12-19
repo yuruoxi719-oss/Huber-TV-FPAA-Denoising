@@ -1,0 +1,8 @@
+series,common_first,strict_joint_first,t_s,later_failing_samples,exits,max_feas
+cameraman_exp,13.22,15.34,15.34,0,0,0.014051331915291065
+coins_exp,7.38,11.69,11.78,5,2,0
+fabric_exp,7.52,11.72,11.74,1,1,0
+synthetic_fixed,8.69,13.66,13.66,0,0,0
+synthetic_exp,6.68,11.06,11.24,12,3,0
+cameraman_fixed,NA,NA,NA,NA,0,0.015122172517139987
+cameraman_tight,13.22,15.34,15.34,0,0,0.014051332622859958

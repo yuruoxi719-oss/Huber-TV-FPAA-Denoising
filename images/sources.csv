@@ -1,0 +1,4 @@
+image,filename,height,width,channels,row_first,row_last,col_first,col_last,sha256
+cameraman,cameraman.tif,256,256,1,97,160,97,160,bae785b3236037abe32914516e758ea108eac0a2f3430f3f4216574bbae6ea51
+coins,coins.png,246,300,1,92,155,119,182,e7dcc41c9b38659eb8c217815ece69778e218df97bd5167235cc2f6d45419e21
+fabric,fabric.png,480,640,3,209,272,289,352,a41044de24d4e093b0bb51b36c93381ceb300839ac23f654cdb2c5c26e57d80e
