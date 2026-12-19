@@ -72,8 +72,19 @@ imshow([clean,reshape(b,size(clean)),restored],[0 1])
 
 The observation `b` is unclipped. The initial x and z are clipped to [0,1], with zero dual states. PSNR and SSIM use a peak and dynamic range of 1. Reported gains are relative to the noisy observation. The FISTA solution defines the optimization reference. The PG estimate provides an independent comparison.
 
+The [reference history directory](images/references/) contains a separate CSV for each of the two methods on Cameraman, Coins and Fabric. Each history starts at iteration zero with the clipped observation. Both methods use a step size of 1/17. The columns give the iteration index, objective value, normalized projected gradient residual (`ropt`) and maximum box violation (`feas`). The last row corresponds to the same image and method in [metrics.csv](images/metrics.csv). To inspect a history without the original image, run
+
+```matlab
+T = readtable(fullfile('images','references','cameraman_FISTA.csv'));
+T([1 end],:)
+```
+
 Six primary integrations use `ode15s` at relative and absolute tolerances 1e-7 and 1e-9. A separate Cameraman comparison uses 1e-8 and 1e-10. Each trace has 2,001 samples over [0,20]. The common thresholds on `ropt` and `feas` are 1e-4 and 1e-6. The strict joint thresholds on `ropt`, `feas` and `relative_reference_error` are 1e-6, 1e-6 and 1e-5. The start of the final uninterrupted qualifying segment is `t_s`. NA indicates no such segment or an inapplicable count. RHS evaluations cover the full interval.
 
 ## Citation and integrity
 
 Please cite the version used in your work. [CITATION.cff](CITATION.cff) records the seven creators in manuscript order. [SHA256SUMS](SHA256SUMS) lists the checksums of all research files and verification scripts.
+
+## Licensing
+
+[CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers the research data and documentation. The [MIT License](LICENSES/MIT.txt) covers the MATLAB code. See [license terms by file type](LICENSE.md) for details.

@@ -1,5 +1,5 @@
 cff-version: "1.2.0"
-message: "Please cite this dataset when using these data or MATLAB functions."
+message: "Please cite this version. CC BY 4.0 applies to data and documentation. MIT applies to MATLAB code."
 type: "dataset"
 title: "Data and MATLAB code for Constrained Huber-TV Image Denoising via an Accelerated Primal–Dual Projection Neurodynamic Approach: FPAA Realization and Validation"
 authors:
@@ -24,7 +24,8 @@ authors:
   - given-names: "Hongsong"
     family-names: "Wen"
     affiliation: "School of Artificial Intelligence and Computer Science, Anqing Normal University, Anqing 246133, China"
-version: "1.0.0"
+version: "1.0.1"
+license: ["CC-BY-4.0", "MIT"]
 keywords:
   - "Huber total variation"
   - "image denoising"
